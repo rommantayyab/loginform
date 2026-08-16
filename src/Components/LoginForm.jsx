@@ -14,21 +14,21 @@ function LoginForm() {
     }
 
     setError("");
-    alert("✅ Login Successful!");
+    alert(" Login Successful!");
   };
 
   return (
     <form onSubmit={handleSubmit}>
       <input
         type="email"
-        placeholder="📧 Enter Email"
+        placeholder=" Enter Email"
         value={email}
         onChange={(e) => setEmail(e.target.value)}
       />
 
       <input
         type="password"
-        placeholder="🔑 Enter Password"
+        placeholder=" Enter Password"
         value={password}
         onChange={(e) => setPassword(e.target.value)}
       />
